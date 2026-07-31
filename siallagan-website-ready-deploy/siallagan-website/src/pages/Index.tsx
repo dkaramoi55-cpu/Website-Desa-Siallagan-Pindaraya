@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import Entrance from "@/components/Entrance";
 
 const HERO_IMG = "mainhero.jpeg?auto=compress&cs=tinysrgb&w=1260";
-const VILLAGE_IMG = "https://images.pexels.com/photos/6713121/pexels-photo-6713121.jpeg";
+const VILLAGE_IMG = "index1.jpeg";
 
 const features = [
   {
