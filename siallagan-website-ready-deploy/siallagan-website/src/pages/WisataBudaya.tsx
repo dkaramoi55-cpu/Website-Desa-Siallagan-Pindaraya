@@ -19,7 +19,7 @@ const FERRY_IMG = "https://images.pexels.com/photos/10058767/pexels-photo-100587
 const SIBEABEA_IMG = "https://images.pexels.com/photos/29991372/pexels-photo-29991372.jpeg";
 const HOLBUNG_IMG = "https://images.pexels.com/photos/30756679/pexels-photo-30756679.jpeg";
 
-const WHATSAPP_NUMBER = "6281234567890"; // Nomor WhatsApp desa
+const WHATSAPP_NUMBER = "6283115379013"; // Nomor WhatsApp desa
 
 // Destinasi & fasilitas paket "Explore Danau Toba" — SAMA untuk keempat paket
 // di bawah (2 Hari 2 Malam). Yang membedakan tiap paket hanya jumlah rombongan
