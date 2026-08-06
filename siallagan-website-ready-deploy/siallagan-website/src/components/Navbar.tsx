@@ -4,9 +4,9 @@ import { Menu, X, ChevronDown } from "lucide-react";
 
 // Ganti dengan URL media sosial resmi Desa Siallagan Pindaraya
 const SOCIAL_LINKS = {
-  instagram: "https://instagram.com/siallaganpindaraya",
-  facebook: "https://facebook.com/siallaganpindaraya",
-  tiktok: "https://tiktok.com/@siallaganpindaraya",
+  instagram: "https://www.instagram.com/desasiallaganpindaraya?",
+  facebook: "https://facebook.com/siallagan.pindaraya.culture",
+  tiktok: "https://www.tiktok.com/@siallaganpindaraya_77",
 };
 
 const Navbar = () => {
